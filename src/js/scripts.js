@@ -1,3 +1,7 @@
+// ==========================
+// CADASTRO E CEP
+// ==========================
+
 const cadastro = document.getElementById("cadastro");
 const cep = document.getElementById("cep");
 
@@ -51,6 +55,10 @@ function buscarCEP() {
 
 }
 
+// ==========================
+// CONFIRMAÇÃO DE SENHA
+// ==========================
+
 const confirmarSenha = document.getElementById("confirmarSenha");
 
 if (confirmarSenha) {
@@ -73,6 +81,10 @@ if (confirmarSenha) {
 
 }
 
+// ==========================
+// ENVIO DO CADASTRO
+// ==========================
+
 if (cadastro) {
 
     cadastro.addEventListener("submit", function (e) {
@@ -81,7 +93,7 @@ if (cadastro) {
 
         const email = document.getElementById("email").value;
         const senha = document.getElementById("senha").value;
-        const confirmarSenha = document.getElementById("confirmarSenha").value;
+        const confirmar = document.getElementById("confirmarSenha").value;
 
         const validarEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
@@ -95,15 +107,15 @@ if (cadastro) {
 
         }
 
-        if (senha !== confirmarSenha) {
+        if (senha !== confirmar) {
 
             document.getElementById("confirmarSenha").style.border = "2px solid red";
-        
+
             alert("As senhas não são iguais!");
-        
+
             return;
         }
-        
+
         document.getElementById("confirmarSenha").style.border = "";
 
         if (document.getElementById("logradouro").value === "") {
@@ -116,6 +128,38 @@ if (cadastro) {
 
         }
 
+        // ==========================
+        // LOCAL STORAGE
+        // ==========================
+
+        const usuario = {
+
+            nome: document.getElementById("nome").value,
+
+            usuario: document.getElementById("usuario").value,
+
+            email: document.getElementById("email").value,
+
+            cep: document.getElementById("cep").value,
+
+            rua: document.getElementById("logradouro").value,
+
+            numero: document.getElementById("numero").value,
+
+            bairro: document.getElementById("bairro").value,
+
+            cidade: document.getElementById("cidade").value,
+
+            estado: document.getElementById("estado").value,
+
+            complemento: document.getElementById("complemento").value
+
+        };
+
+        localStorage.setItem("usuario", JSON.stringify(usuario));
+
+        console.log("Dados salvos:", usuario);
+
         alert("Cadastro realizado com sucesso! Agora você pode jogar.");
 
         window.location.href = "index.html";
@@ -124,15 +168,33 @@ if (cadastro) {
 
 }
 
+// ==========================
+// BOTÃO JOGAR
+// ==========================
+
 function jogar() {
 
-    const resposta = confirm("Para jogar é necessário realizar um cadastro.\n\nDeseja ir para a página de cadastro?");
+    const usuario = localStorage.getItem("usuario");
 
-    if (resposta) {
-        window.location.href = "cadastro.html";
+    if (usuario) {
+
+        alert("Bom jogo!");
+
+        return;
+
     }
 
+    const resposta = confirm(
+        "Para jogar é necessário realizar um cadastro.\n\nDeseja ir para a página de cadastro?"
+    );
 
+    if (resposta) {
+
+        window.location.href = "cadastro.html";
+
+    }
+
+}
 
 // ==========================
 // MENU CATEGORIAS
@@ -140,9 +202,9 @@ function jogar() {
 
 const dropdowns = document.querySelectorAll(".dropdown > a");
 
-dropdowns.forEach(function(menu){
+dropdowns.forEach(function (menu) {
 
-    menu.addEventListener("click", function(e){
+    menu.addEventListener("click", function (e) {
 
         e.preventDefault();
 
@@ -151,5 +213,3 @@ dropdowns.forEach(function(menu){
     });
 
 });
-
-}
