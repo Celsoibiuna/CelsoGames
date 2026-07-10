@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Celso Games | Corridas</title>
+
+    <link rel="stylesheet" href="../src/css/styles.css">
+</head>
+
+<body>
+
+    <!-- Cabeçalho -->
+
+    <header>
+
+        <div class="logo">
+            <a href="index.html">
+                <img src="../assets/images/CelsoGames.png" alt="Celso Games">
+            </a>
+        </div>
+
+        <nav>
+    <ul>
+
+        <li><a href="index.html">Início</a></li>
+
+        <li><a href="index.html#games">Jogos</a></li>
+
+        <li class="dropdown">
+            <a href="#">Categorias ▾</a>
+
+            <ul class="dropdown-menu">
+                <li><a href="aventura.html">🎮 Aventura</a></li>
+                <li><a href="retro.html">🕹️ Retrô</a></li>
+                <li><a href="corrida.html">🏁 Corridas</a></li>
+                <li><a href="esportes.html">⚽ Esportes</a></li>
+                <li><a href="puzzle.html">🧩 Puzzle</a></li>
+                <li><a href="arcade.html">👾 Arcade</a></li>
+                <li><a href="acao.html">🔥 Ação</a></li>
+            </ul>
+        </li>
+
+        <li><a href="contato.html">Contato</a></li>
+
+        <li>
+            <a href="cadastro.html" class="btn-cadastro">
+                Cadastre-se
+            </a>
+        </li>
+
+    </ul>
+</nav>
+
+    </header>
+
+    <!-- Banner -->
+
+    <section class="banner">
+
+        <h2>🏁 Jogos de Corrida</h2>
+
+        <p>
+            Acelere nos melhores simuladores e jogos arcade de corrida.
+            Dos campeonatos oficiais da Fórmula 1 às disputas urbanas mais eletrizantes.
+        </p>
+
+    </section>
+
+    <!-- Jogos -->
+
+    <section id="games">
+
+        <h2>Os Melhores Jogos de Corrida</h2>
+
+        <div class="game-list">
+
+            <!-- Forza Horizon 5 -->
+            <div class="game-item">
+                <img src="../assets/images/corrida/Forza_Horizon.jpg" alt="Forza Horizon 5">
+        
+                <h3>Forza Horizon 5</h3>
+        
+                <p>
+                    O ápice da corrida de mundo aberto, oferecendo um mapa gigantesco ambientado no México,
+                    centenas de carros e muita liberdade.
+                </p>
+        
+                <p>
+                    Avaliação:
+                    <span class="stars">★★★★★</span>
+                </p>
+        
+                <button onclick="jogar()">Jogar</button>
+            </div>
+        
+            <!-- Gran Turismo 7 -->
+            <div class="game-item">
+                <img src="../assets/images/corrida/Gran Turismo.jpg" alt="Gran Turismo 7">
+        
+                <h3>Gran Turismo 7</h3>
+        
+                <p>
+                    Considerado o rei da simulação para consoles, alia gráficos impressionantes
+                    a uma mecânica de direção profunda e realista.
+                </p>
+        
+                <p>
+                    Avaliação:
+                    <span class="stars">★★★★★</span>
+                </p>
+        
+                <button onclick="jogar()">Jogar</button>
+            </div>
+        
+            <!-- Assetto Corsa Competizione -->
+            <div class="game-item">
+                <img src="../assets/images/corrida/Assetto Corsa Competizione.jpg" alt="Assetto Corsa Competizione">
+        
+                <h3>Assetto Corsa Competizione</h3>
+        
+                <p>
+                    O preferido dos entusiastas de circuitos fechados e provas de GT3 e GT4.
+                </p>
+        
+                <p>
+                    Avaliação:
+                    <span class="stars">★★★★☆</span>
+                </p>
+        
+                <button onclick="jogar()">Jogar</button>
+            </div>
+        
+            <!-- F1 25 -->
+            <div class="game-item">
+                <img src="../assets/images/corrida/f1-25.jpg" alt="F1 25">
+        
+                <h3>F1 25</h3>
+        
+                <p>
+                    O jogo oficial da Fórmula 1, trazendo todas as escuderias, pilotos e circuitos
+                    do campeonato mundial.
+                </p>
+        
+                <p>
+                    Avaliação:
+                    <span class="stars">★★★★☆</span>
+                </p>
+        
+                <button onclick="jogar()">Jogar</button>
+            </div>
+        
+            <!-- Mario Kart 8 Deluxe -->
+            <div class="game-item">
+                <img src="../assets/images/corrida/Mario Kart 8 Deluxe.jpg" alt="Mario Kart 8 Deluxe">
+        
+                <h3>Mario Kart 8 Deluxe</h3>
+        
+                <p>
+                    O melhor jogo de corrida de kart, com pistas criativas e disputas frenéticas
+                    cheias de itens.
+                </p>
+        
+                <p>
+                    Avaliação:
+                    <span class="stars">★★★★★</span>
+                </p>
+        
+                <button onclick="jogar()">Jogar</button>
+            </div>
+        
+            <!-- Need for Speed Unbound -->
+            <div class="game-item">
+                <img src="../assets/images/corrida/nfesped.jpg" alt="Need for Speed Unbound">
+        
+                <h3>Need for Speed Unbound</h3>
+        
+                <p>
+                    Destaque pelo estilo visual único e corridas urbanas intensas com perseguições policiais.
+                </p>
+        
+                <p>
+                    Avaliação:
+                    <span class="stars">★★★★☆</span>
+                </p>
+        
+                <button onclick="jogar()">Jogar</button>
+            </div>
+        
+            <!-- BeamNG.drive -->
+            <div class="game-item">
+                <img src="../assets/images/corrida/BeamNG.drive.jpg" alt="BeamNG.drive">
+        
+                <h3>BeamNG.drive</h3>
+        
+                <p>
+                    Conhecido pelo incrível sistema de física e danos mecânicos extremamente realistas.
+                </p>
+        
+                <p>
+                    Avaliação:
+                    <span class="stars">★★★★★</span>
+                </p>
+        
+                <button onclick="jogar()">Jogar</button>
+            </div>
+        
+        
+
+        </div>
+
+    </section>
+
+    <!-- Sobre -->
+
+    <section class="contact-form">
+
+        <h2>Sobre a Categoria</h2>
+
+        <p style="text-align:justify; line-height:30px;">
+
+            A categoria de corrida reúne desde simuladores extremamente realistas até jogos arcade
+            repletos de diversão. Aqui você encontra experiências para todos os estilos de piloto:
+            explorar o mundo aberto de Forza Horizon 5, competir em campeonatos oficiais da Fórmula 1,
+            dominar os circuitos de Gran Turismo 7 ou viver perseguições eletrizantes em Need for Speed
+            Unbound. Seja em pistas, cidades ou estradas, a velocidade é a protagonista.
+
+        </p>
+
+    </section>
+
+    <!-- Rodapé -->
+
+    <footer>
+
+        <p>© 2026 Celso Games - Todos os direitos reservados.</p>
+
+    </footer>
+
+    <script src="../src/js/scripts.js"></script>
+
+</body>
+
+</html>
